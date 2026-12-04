@@ -54,6 +54,6 @@ Graduating in Computer Science (UQTR, December 2026), I build REST APIs with **F
 - 💼 [LinkedIn](https://www.linkedin.com/in/lokmen-abid-28a31220b)
 - ✍️ [Medium](https://medium.com/@lokmenabid)
 - 📧 Lokmen.Abid@uqtr.ca
-- 💼 [LinkedIn](https://www.linkedin.com/in/lokmen-abid-28a31220b)
+
 - ✍️ [Medium](https://medium.com/@lokmenabid)
 - 📧 **VOTRE_COURRIEL_PERSONNEL@exemple.com**
