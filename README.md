@@ -7,7 +7,7 @@
 
 ---
 
-## 🇫🇷 À propos
+## À propos
 
 Finissant au baccalauréat en informatique (UQTR, décembre 2026), je conçois des API REST avec **FastAPI** et **MongoDB** qui intègrent des modèles d'IA. J'aime les projets où le backend, les données et l'IA se rejoignent : authentification sécurisée, validation humain-IA, recherche sémantique, vision par ordinateur.
 
@@ -15,7 +15,7 @@ Finissant au baccalauréat en informatique (UQTR, décembre 2026), je conçois d
 - 🌱 J'apprends : **AWS** (certification prévue prochainement)
 - 💬 Parlez-moi de : Python, FastAPI, MLOps, vision par ordinateur, NLP
 
-## 🇬🇧 About
+## About
 
 Graduating in Computer Science (UQTR, December 2026), I build REST APIs with **FastAPI** and **MongoDB** that integrate AI models. I enjoy projects where backend, data and AI meet: secure authentication, human-in-the-loop validation, semantic search, computer vision.
 
